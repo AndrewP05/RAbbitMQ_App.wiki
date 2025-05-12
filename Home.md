@@ -14,7 +14,7 @@ Esta aplicación demuestra un flujo de publicación/suscripción (pub/sub) con R
 | Requerimientos | Versión |
 | ------------- | ------------- |
 | JDK | 17 o superior |
-| Apache Kafka | 4.0 o superior |
+| RabbitMQ | 4.0 o superior |
 
 ## **Integrantes**   
 - **Andres Santiago Puentes Munevar**  
