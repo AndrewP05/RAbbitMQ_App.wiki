@@ -1,1 +1,3 @@
 ![image](https://github.com/user-attachments/assets/810b477b-0e76-4629-a06f-785d51bdf4ff)
+
+El diagrama de despliegue muestra cómo se distribuyen los componentes del sistema en el entorno físico o virtual. Representa tres nodos principales: el productor, el consumidor y el servidor de RabbitMQ. El productor y el consumidor se ejecutan como aplicaciones Java independientes (por ejemplo, como archivos .jar) y se comunican con RabbitMQ a través de la red. RabbitMQ actúa como intermediario entre ellos, gestionando una cola llamada product-queue.
