@@ -1,1 +1,3 @@
 ![image](https://github.com/user-attachments/assets/6ed01a69-cc50-468d-99df-39d591db60f3)
+
+El diagrama de clases representa la estructura estática del sistema, mostrando las clases principales de la aplicación (EcommerceProducer y EcommerceConsumer), sus atributos y las relaciones con otras clases como Connection, Channel y DeliverCallback de la librería RabbitMQ. Se organiza dentro del paquete co.AndrewP05, ilustrando que ambas clases dependen del broker para enviar y recibir mensajes. Además, se incluyen métodos representativos para mostrar la funcionalidad interna como la conexión al broker, la publicación y el consumo de mensajes.
